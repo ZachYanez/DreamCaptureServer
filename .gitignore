@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+*.env
+*.local
+
+# Firebase service account credentials
+*-firebase-adminsdk-*.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds
+/dist
+
+# Misc
+.DS_Store
